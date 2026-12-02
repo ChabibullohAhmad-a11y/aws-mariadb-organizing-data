@@ -20,9 +20,9 @@ Dokumentasi praktikum dari program **AWS re/Start** mengenai pengelolaan dan pen
 ## 📸 Bukti Pengerjaan (Screenshots)
 
 ### 1. Hasil Eksekusi Query SQL di MariaDB (via Session Manager)
-<img width="650" height="1030" alt="273" src="https://github.com/user-attachments/assets/fc519039-1cec-43a3-adb7-dabdf62ec3c5" />
+<img width="650" alt="273" src="https://github.com/user-attachments/assets/fc519039-1cec-43a3-adb7-dabdf62ec3c5" />
 
 
 ### 2. Status Penyelesaian Lab (1/1 Points)
-<img width="450" height="1030" alt="Lab 273" src="https://github.com/user-attachments/assets/d4b42f2d-0fe3-41af-b623-5fb944482509" />
+<img width="450"  alt="Lab 273" src="https://github.com/user-attachments/assets/d4b42f2d-0fe3-41af-b623-5fb944482509" />
 
